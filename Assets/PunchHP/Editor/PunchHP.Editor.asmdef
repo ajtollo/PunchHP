@@ -1,0 +1,1 @@
+{ "name": "PunchHP.Editor", "references": ["PunchHP", "PunchHP.Demo", "Unity.TextMeshPro", "UnityEngine.UI", "Unity.InputSystem"], "includePlatforms": ["Editor"] }
