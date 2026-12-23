@@ -6,7 +6,7 @@ A health bar that takes the punch: it freezes, flashes, shakes, and pieces break
 
 The demo is a boxing gym with a bag to hit.
 
-**[See it moving and read the guide](https://claude.ai/artifact/SzBFzU7QzjyhRjT73rabr7#punch-hp)**
+**[See it moving and read the guide](https://khesir-tech-art-packs.vercel.app/#punch-hp)**
 
 ## Looks
 
